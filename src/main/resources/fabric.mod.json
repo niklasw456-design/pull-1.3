@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "fernklick",
+  "version": "${version}",
+  "name": "Fernklick",
+  "environment": "client",
+  "entrypoints": { "client": ["de.fernklick.Fernklick"] },
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
